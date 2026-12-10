@@ -3,7 +3,7 @@
  "package": "composio",
  "version": "1.0.0",
  "title": "مكتبة composio للغة APL",
- "description": "مكتبة composio للغة APL. كلمات عربية للغة APL تلف حزمة composio.",
+ "description": "دمج أدوات Composio في التطبيقات بأسماء عربية: الإعدادات وسياق الطلب.",
  "entry": "composio_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
